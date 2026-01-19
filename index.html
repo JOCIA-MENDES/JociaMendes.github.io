@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+        /* Smooth scrolling for navbar links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Add spacing so content is not hidden behind fixed navbar */
+body {
+  padding-top: 80px;
+}
+
+/* Navbar styling */
+#mainNav .nav-link {
+  font-weight: 600;
+  color: #000;
+}
+
+#mainNav .nav-link:hover {
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+      /* About section tweaks to match the mockup */
+      #about {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+
+      /* Big "About" header */
+      .about-title {
+        font-weight: 800;
+        letter-spacing: 0.5px;
+      }
+
+      /* Picture placeholder sizing + rounded corners */
+      .about-photo {
+        width: 260px;
+        height: 200px;
+        object-fit: cover;         /* keeps the image nicely cropped */
+        border-radius: 28px;       /* rounded rectangle like the mockup */
+        background: #e9ecef;       /* shows a light placeholder if image is missing */
+      }
+
+      /* Keep paragraphs centered with a readable max width */
+      .about-text {
+        max-width: 980px;
+      }
+      /* Skills section icon sizing to match the mockup */
+.skill-icon {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+/* Contact section styling to match the mockup */
+.contact-section {
+  background: #000;
+}
+
+/* Small circular icon holders for email/phone */
+.contact-icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Email/phone text style */
+.contact-info-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.75rem;
+}
+
+.contact-info-link:hover {
+  text-decoration: underline;
+}
+
+/* Social circles (pink) */
+.social-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #d96bb3; /* pink circle like the mockup */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Platform icons inside the pink circles */
+.social-icon {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+
+    </style>
+  </head>
+
+  <body>
+    <div id="top"></div>
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+
+    <!-- Mobile toggle button -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#top">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <!-- ABOUT SECTION: paste this <section> into your existing <body> -->
+    <section id="about">
+      <div class="container">
+        <div class="text-center">
+          <h1 class="about-title display-1 mb-4">About</h1>
+
+          <!-- Personal picture placeholder -->
+          <img
+            src="images/about/1.jpg"
+            class="about-photo shadow-sm mb-4"
+            alt="Portrait placeholder"
+          />
+
+          <!-- Paragraph block 1 -->
+          <p class="about-text mx-auto fs-5 text-body-secondary mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Morbi sit amet dolor dolor.
+            Suspendisse ligula elit, hendrerit ut bibendum quis, facilisis vitae est. Vivamus vitae
+            felis sit amet sem rhoncus euismod. Praesent sem dolor, ullamcorper nec tempor quis,
+            pulvinar sed dolor. Quisque pretium felis ac nisi posuere, id commodo lorem porttitor.
+            Nam in condimentum ex. Nam accumsan nisl turpis, sed tempus dolor volutpat non. Proin
+            id enim feugiat ipsum consectetur mattis. Nam blandit venenatis nisi, convallis imperdiet
+            nisi condimentum at.
+          </p>
+
+          <!-- Paragraph block 2 -->
+          <p class="about-text mx-auto fs-5 text-body-secondary mb-0">
+            Duis convallis ligula sed pretium tristique. Duis nunc risus, lacinia eget cursus id,
+            suscipit ac metus. Sed varius sed tortor congue aliquam. In in dapibus diam, in auctor
+            purus. Praesent vitae tristique diam. Donec tincidunt hendrerit tortor, vitae lobortis
+            purus rutrum sit amet. Nunc non arcu vitae leo rhoncus tincidunt vel sed urna. Sed sed
+            efficitur dui. Morbi id velit nisi. Fusce luctus placerat purus eu cursus.
+          </p>
+        </div>
+      </div>
+    </section>
+<section id="projects" class="py-5">
+  <div class="container text-center">
+    <!-- Section Title -->
+    <h1 class="display-1 fw-bold mb-5">Projects</h1>
+
+    <!-- Cards Row -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/projects/1.jpg" class="card-img-top rounded-4" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Project 1</h5>
+            <p class="card-text text-body-secondary">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+              Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+              scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+              lacinia tincidunt.
+            </p>
+            <p class="fw-semibold mb-0">
+              <a href="#" class="text-decoration-none">Blog Post</a> |
+              <a href="#" class="text-decoration-none">Source Code</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/projects/2.jpg" class="card-img-top rounded-4" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Project 2</h5>
+            <p class="card-text text-body-secondary">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+              Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+              scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+              lacinia tincidunt.
+            </p>
+            <p class="fw-semibold mb-0">
+              <a href="#" class="text-decoration-none">Blog Post</a> |
+              <a href="#" class="text-decoration-none">Source Code</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="images/projects/3.jpg" class="card-img-top rounded-4" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Project 3</h5>
+            <p class="card-text text-body-secondary">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+              Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+              scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+              lacinia tincidunt.
+            </p>
+            <p class="fw-semibold mb-0">
+              <a href="#" class="text-decoration-none">Blog Post</a> |
+              <a href="#" class="text-decoration-none">Source Code</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="skills" class="py-5">
+  <div class="container text-center">
+    <!-- Section Title -->
+    <h1 class="display-1 fw-bold mb-5">Skills</h1>
+
+    <!-- Skills Grid -->
+    <div class="row g-5 justify-content-center">
+
+      <!-- Skill 1 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="px-3">
+          <img
+            src="images/skills/1.png"
+            class="skill-icon mb-3"
+            alt="Python icon"
+          />
+          <h3 class="fw-bold mb-2">Python</h3>
+          <p class="text-body-secondary mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+            Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+            scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+            lacinia tincidunt.
+          </p>
+          <a href="#" class="fw-semibold text-decoration-none">Link to course or bootcamp</a>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="px-3">
+          <img
+            src="images/skills/2.png"
+            class="skill-icon mb-3"
+            alt="Data Visualization icon"
+          />
+          <h3 class="fw-bold mb-2">Data Visualization</h3>
+          <p class="text-body-secondary mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+            Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+            scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+            lacinia tincidunt.
+          </p>
+          <a href="#" class="fw-semibold text-decoration-none">Link to course or bootcamp</a>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="px-3">
+          <img
+            src="images/skills/3.png"
+            class="skill-icon mb-3"
+            alt="SQL icon"
+          />
+          <h3 class="fw-bold mb-2">SQL</h3>
+          <p class="text-body-secondary mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+            Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+            scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+            lacinia tincidunt.
+          </p>
+          <a href="#" class="fw-semibold text-decoration-none">Link to course or bootcamp</a>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="px-3">
+          <img
+            src="images/skills/4.png"
+            class="skill-icon mb-3"
+            alt="Data Storytelling icon"
+          />
+          <h3 class="fw-bold mb-2">Data Storytelling</h3>
+          <p class="text-body-secondary mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed nisl erat.
+            Sed et purus ornare, eleifend tellus ut, fermentum arcu. Maecenas lacinia
+            scelerisque arcu a eleifend. Suspendisse imperdiet arcu ex, vel feugiat enim
+            lacinia tincidunt.
+          </p>
+          <a href="#" class="fw-semibold text-decoration-none">Link to course or bootcamp</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-section py-5">
+  <div class="container text-center">
+    <!-- Title -->
+    <h1 class="display-1 fw-bold text-white mb-5">Contact Me</h1>
+
+    <!-- Email + Phone row -->
+    <div class="row justify-content-center align-items-center g-4 mb-5">
+      <div class="col-12 col-md-5">
+        <div class="d-flex justify-content-center align-items-center gap-3">
+          <span class="contact-icon-circle">
+            <!-- envelope icon (inline SVG so you don't need extra files) -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zM14.247 12 9.08 8.897 8 9.546l-1.08-.649L1.753 12H14.247zM1 11.105l4.708-2.897L1 5.383v5.722z"/>
+            </svg>
+          </span>
+
+          <a href="mailto:lorenipsum@gmail.com" class="contact-info-link">
+            lorenipsum@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-5">
+        <div class="d-flex justify-content-center align-items-center gap-3">
+          <span class="contact-icon-circle">
+            <!-- phone icon (inline SVG so you don't need extra files) -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M3.654 1.328a.678.678 0 0 1 .737-.073l2.522 1.26a.678.678 0 0 1 .291.88l-1.01 2.02a.678.678 0 0 1-.746.372l-1.516-.303a11.72 11.72 0 0 0 5.516 5.516l.303-1.516a.678.678 0 0 1 .372-.746l2.02-1.01a.678.678 0 0 1 .88.291l1.26 2.522a.678.678 0 0 1-.073.737l-1.27 1.27c-.329.329-.83.445-1.268.287-1.547-.547-3.262-1.517-4.97-3.225C4.188 8.73 3.218 7.015 2.671 5.468c-.158-.438-.042-.94.287-1.268l1.27-1.27z"/>
+            </svg>
+          </span>
+
+          <a href="tel:+14150000000" class="contact-info-link">
+            415xxxxxxx
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social icons row -->
+    <div class="row justify-content-center g-4">
+      <!-- LinkedIn -->
+      <div class="col-6 col-md-2">
+        <a href="#" class="text-decoration-none">
+          <div class="social-circle mx-auto mb-3">
+            <img src="icons/linkedin.png" class="social-icon" alt="LinkedIn">
+          </div>
+          <div class="text-white fs-5">LinkedIn</div>
+        </a>
+      </div>
+
+      <!-- Twitter -->
+      <div class="col-6 col-md-2">
+        <a href="#" class="text-decoration-none">
+          <div class="social-circle mx-auto mb-3">
+            <img src="icons/twitter.png" class="social-icon" alt="Twitter">
+          </div>
+          <div class="text-white fs-5">Twitter</div>
+        </a>
+      </div>
+
+      <!-- GitHub -->
+      <div class="col-6 col-md-2">
+        <a href="#" class="text-decoration-none">
+          <div class="social-circle mx-auto mb-3">
+            <img src="icons/github.png" class="social-icon" alt="GitHub">
+          </div>
+          <div class="text-white fs-5">GitHub</div>
+        </a>
+      </div>
+
+      <!-- Medium -->
+      <div class="col-6 col-md-2">
+        <a href="#" class="text-decoration-none">
+          <div class="social-circle mx-auto mb-3">
+            <img src="icons/medium.png" class="social-icon" alt="Medium">
+          </div>
+          <div class="text-white fs-5">Medium</div>
+        </a>
+      </div>
+
+      <!-- YouTube -->
+      <div class="col-6 col-md-2">
+        <a href="#" class="text-decoration-none">
+          <div class="social-circle mx-auto mb-3">
+            <img src="icons/youtube.png" class="social-icon" alt="YouTube">
+          </div>
+          <div class="text-white fs-5">YouTube</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Bootstrap JS (optional, but fine to include) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
